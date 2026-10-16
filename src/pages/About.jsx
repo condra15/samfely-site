@@ -33,9 +33,8 @@ import './About.css';
 
 const teamMembers = [
   { name: 'Adeola Aderin', role: 'Chief Executive Officer', image: adeolaImg, color: '#E24B4A' },
-  { name: 'Hillary Babalola', role: 'Chief Operations Officer', image: hillaryImg, color: '#7F77DD' },
-  { name: 'Chris Yankah', role: 'Chief Technology Officer', image: chrisImg, color: '#7F77DD' },
-  { name: 'Dr. Latoya Nugent', role: 'Content Specialist', image: latoyaNugentImg, color: '#D85A30' },
+  { name: 'Hillary Babalola', role: 'Assistant Director', image: hillaryImg, color: '#7F77DD' },
+  { name: 'Chris Yankah', role: 'Information Technology Officer', image: chrisImg, color: '#7F77DD' },
   { name: 'Caitlin Dignan', role: 'Content Specialist', image: caitlinDignanImg, color: '#D85A30' },
   { name: 'Kimolyn Massop', role: 'Human Resources Personnel', image: kimolynImg, color: '#378ADD' },
   { name: 'Yvonne Perez', role: 'Program Site Director', image: yvonneImg, color: '#639922' },
