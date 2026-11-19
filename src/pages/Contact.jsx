@@ -23,7 +23,7 @@ export default function Contact() {
               </div>
               <div className="contact-block">
                 <h3 className="contact-block-title chalk-subheading" style={{color:'var(--c-green)'}}>Phone</h3>
-                <a href="tel:+16469324778" className="contact-link">Call us: (718) 708-1990</a>
+                <a href="tel:+17187081990" className="contact-link">Call us: (718) 708-1990</a>
               </div>
               <div className="contact-block">
                 <h3 className="contact-block-title chalk-subheading" style={{color:'var(--c-coral)'}}>Visit us</h3>
