@@ -1,6 +1,6 @@
 import { DoodleScatter } from '../components/ChalkDoodles';
 import RainbowText from '../components/RainbowText';
-import { PUBLIC_EMAIL, ORG_NAME, ADDRESS_LINES, ENROLL_URL, VOLUNTEER_URL } from '../siteConfig';
+import { PUBLIC_EMAIL, PUBLIC_PHONE, PUBLIC_PHONE_TEL, ORG_NAME, ADDRESS_LINES, ENROLL_URL, VOLUNTEER_URL } from '../siteConfig';
 import './Contact.css';
 
 export default function Contact() {
@@ -20,6 +20,10 @@ export default function Contact() {
               <div className="contact-block">
                 <h3 className="contact-block-title chalk-subheading" style={{color:'var(--c-blue)'}}>Email</h3>
                 <a href={`mailto:${PUBLIC_EMAIL}`} className="contact-link">{PUBLIC_EMAIL}</a>
+              </div>
+              <div className="contact-block">
+                <h3 className="contact-block-title chalk-subheading" style={{color:'var(--c-green)'}}>Phone</h3>
+                <a href={PUBLIC_PHONE_TEL} className="contact-link">Call us: {PUBLIC_PHONE}</a>
               </div>
               <div className="contact-block">
                 <h3 className="contact-block-title chalk-subheading" style={{color:'var(--c-coral)'}}>Visit us</h3>

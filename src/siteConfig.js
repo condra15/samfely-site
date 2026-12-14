@@ -2,6 +2,8 @@
 
 export const ORG_NAME = 'Samfely Afterschool Program';
 export const PUBLIC_EMAIL = 'info@samfely.org';
+export const PUBLIC_PHONE = '(718) 708-1990';
+export const PUBLIC_PHONE_TEL = 'tel:+17187081990';
 export const ADDRESS_LINES = ['110 Lenox Road', 'Brooklyn, NY 11226'];
 
 export const ENROLL_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSfqaDDM6_VE82kpKdMeB6MzzeosbjTRSxlKp6bc7NaPeMVHNg/viewform';

@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import logoImg from '../assets/logo.png';
-import { ORG_NAME, PUBLIC_EMAIL, ADDRESS_LINES, ENROLL_URL, VOLUNTEER_URL, DONATE_HREF, DONATE_IS_EXTERNAL, NAV_LINKS } from '../siteConfig';
+import { ORG_NAME, PUBLIC_EMAIL, PUBLIC_PHONE, PUBLIC_PHONE_TEL, ADDRESS_LINES, ENROLL_URL, VOLUNTEER_URL, DONATE_HREF, DONATE_IS_EXTERNAL, NAV_LINKS } from '../siteConfig';
 import './Footer.css';
 
 export default function Footer() {
@@ -18,7 +18,8 @@ export default function Footer() {
             <address className="footer-address">
               {ORG_NAME}<br />
               {ADDRESS_LINES.map((line) => <span key={line}>{line}<br /></span>)}
-              <a href={`mailto:${PUBLIC_EMAIL}`} className="footer-email">{PUBLIC_EMAIL}</a>
+              <a href={`mailto:${PUBLIC_EMAIL}`} className="footer-email">{PUBLIC_EMAIL}</a><br />
+              <a href={PUBLIC_PHONE_TEL} className="footer-email">{PUBLIC_PHONE}</a>
             </address>
           </div>
           <nav className="footer-col" aria-label="Footer">
