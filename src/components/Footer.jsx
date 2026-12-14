@@ -1,8 +1,10 @@
 import { Link } from 'react-router-dom';
 import logoImg from '../assets/logo.png';
+import { ORG_NAME, PUBLIC_EMAIL, PUBLIC_PHONE, PUBLIC_PHONE_TEL, ADDRESS_LINES, ENROLL_URL, VOLUNTEER_URL, DONATE_HREF, DONATE_IS_EXTERNAL, NAV_LINKS } from '../siteConfig';
 import './Footer.css';
 
 export default function Footer() {
+  const external = DONATE_IS_EXTERNAL ? { target: '_blank', rel: 'noopener noreferrer' } : {};
   return (
     <footer className="footer">
       <div className="container">
@@ -13,23 +15,30 @@ export default function Footer() {
               <span className="footer-logo">Samfely</span>
             </div>
             <p className="footer-tagline">Learning, Growing, & Leading</p>
-            <p className="footer-address">110 Lenox Rd, Brooklyn, NY 11226</p>
+            <address className="footer-address">
+              {ORG_NAME}<br />
+              {ADDRESS_LINES.map((line) => <span key={line}>{line}<br /></span>)}
+              <a href={`mailto:${PUBLIC_EMAIL}`} className="footer-email">{PUBLIC_EMAIL}</a><br />
+              <a href={PUBLIC_PHONE_TEL} className="footer-email">{PUBLIC_PHONE}</a>
+            </address>
           </div>
-          <div className="footer-col">
+          <nav className="footer-col" aria-label="Footer">
             <h4 className="footer-col-title">Navigate</h4>
-            <Link to="/" className="footer-link">Home</Link>
-            <Link to="/about" className="footer-link">About</Link>
-            <Link to="/contact" className="footer-link">Contact</Link>
-          </div>
+            {NAV_LINKS.map((link) => (
+              <Link key={link.to} to={link.to} className="footer-link">{link.label}</Link>
+            ))}
+          </nav>
           <div className="footer-col">
-            <h4 className="footer-col-title">Get in touch</h4>
-            <a href="mailto:kmassop@samfely.org" className="footer-link">kmassop@samfely.org</a>
-            <a href="tel:+16469324778" className="footer-link">(718) 708-1990</a>
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfqaDDM6_VE82kpKdMeB6MzzeosbjTRSxlKp6bc7NaPeMVHNg/viewform" className="footer-link footer-enrollment-link" target="_blank" rel="noopener noreferrer">Enrollment form</a>
-            <a href="https://forms.gle/WQihAnkFv8xNRhEb7" className="footer-link footer-volunteer-link" target="_blank" rel="noopener noreferrer">Volunteer with us</a>
+            <h4 className="footer-col-title">Get involved</h4>
+            <a href={ENROLL_URL} className="footer-link footer-enrollment-link" target="_blank" rel="noopener noreferrer">Enrollment form</a>
+            <a href={VOLUNTEER_URL} className="footer-link footer-volunteer-link" target="_blank" rel="noopener noreferrer">Volunteer with us</a>
+            <a href={DONATE_HREF} className="footer-link footer-donate-link" {...external}>Donate</a>
           </div>
         </div>
-        <div className="footer-bottom"><p>&copy; {new Date().getFullYear()} Samfely. All rights reserved.</p></div>
+        <div className="footer-bottom">
+          <p className="footer-nonprofit">Samfely is a 501(c)(3) nonprofit organization. Donations are tax-deductible to the extent allowed by law.</p>
+          <p>&copy; {new Date().getFullYear()} {ORG_NAME}. All rights reserved.</p>
+        </div>
       </div>
     </footer>
   );

@@ -13,6 +13,8 @@ import tiles4 from '../assets/blurred-activity-tiles-4.jpg';
 import connect4 from '../assets/blurred-activity-connect4.jpg';
 import artProject from '../assets/blurred-art-project.jpg';
 import homework from '../assets/blurred-homework.jpg';
+import DonateSection from '../components/DonateSection';
+import { ENROLL_URL } from '../siteConfig';
 import './Home.css';
 
 function FAQItem({ question, answer }) {
@@ -54,7 +56,7 @@ export default function Home() {
           <h1 className="hero-title chalk-heading"><RainbowText text="Learning, Growing, & Leading" /></h1>
           <p className="hero-subtitle chalk-subheading">Samfely is a Brooklyn-based afterschool community where K–8 students explore, grow their confidence, and discover what they're capable of every day after school.</p>
           <div className="hero-actions">
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfqaDDM6_VE82kpKdMeB6MzzeosbjTRSxlKp6bc7NaPeMVHNg/viewform" className="btn-primary" target="_blank" rel="noopener noreferrer">Enroll your child</a>
+            <a href={ENROLL_URL} className="btn-primary" target="_blank" rel="noopener noreferrer">Enroll your child</a>
             <Link to="/about" className="btn-outline">Our story</Link>
           </div>
         </div>
@@ -153,11 +155,13 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="cta-section section-wb">
+      <DonateSection />
+
+      <section className="cta-section section-wb-alt">
         <div className="container cta-content">
           <h2 className="cta-title chalk-heading"><RainbowText text="Ready to enroll?" /></h2>
           <p className="cta-subtitle chalk-subheading">Spots fill up fast. Secure your child's place in our free after-school program today.</p>
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLSfqaDDM6_VE82kpKdMeB6MzzeosbjTRSxlKp6bc7NaPeMVHNg/viewform" className="btn-primary" target="_blank" rel="noopener noreferrer">Enroll your child</a>
+          <a href={ENROLL_URL} className="btn-primary" target="_blank" rel="noopener noreferrer">Enroll your child</a>
         </div>
       </section>
     </div>

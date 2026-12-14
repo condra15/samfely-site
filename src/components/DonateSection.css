@@ -1,0 +1,8 @@
+.donate-section { padding: 72px 0; }
+.donate-content { max-width: 640px; margin: 0 auto; text-align: center; }
+.donate-title { font-size: clamp(32px, 6vw, 44px); margin-bottom: 16px; }
+.donate-text { font-size: 18px; color: var(--wb-text-sub); line-height: 1.7; margin-bottom: 24px; }
+.btn-donate { display: inline-flex; align-items: center; padding: 14px 40px; background: var(--c-coral); color: #fff; font-family: var(--font-clean); font-size: 16px; font-weight: 600; border-radius: 28px; text-decoration: none; transition: background 0.2s, transform 0.15s; }
+.btn-donate:hover { background: #b8471f; transform: translateY(-1px); }
+.donate-note { margin-top: 20px; font-size: 14px; color: var(--wb-text-dim); line-height: 1.6; }
+.donate-note a { color: var(--c-blue); }

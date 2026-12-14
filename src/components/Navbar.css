@@ -47,6 +47,23 @@
   background: #178a64;
   transform: translateY(-1px);
 }
+.navbar-cta-donate {
+  background: var(--c-coral);
+  color: #fff;
+}
+
+.navbar-cta-donate:hover {
+  background: #b8471f;
+  transform: translateY(-1px);
+}
+
+/* Three buttons plus links get tight between tablet and small desktop */
+@media (max-width: 1060px) and (min-width: 769px) {
+  .navbar-link { padding: 8px 10px; font-size: 18px; }
+  .navbar-cta { padding: 9px 14px; font-size: 13px; }
+  .navbar-cta-group { gap: 8px; }
+  .logo-text { font-size: 28px; }
+}
 .navbar-toggle { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 4px; }
 .navbar-toggle span { display: block; width: 24px; height: 2px; background: var(--wb-text); border-radius: 2px; transition: transform 0.3s, opacity 0.3s; }
 .navbar-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
@@ -63,11 +80,12 @@
     border-top: 1px solid rgba(0, 0, 0, 0.06);
     margin-top: 8px;
     gap: 8px;
+    flex-wrap: wrap;
   }
 
   .navbar-cta {
-    flex: 1;
-    padding: 12px 16px;
+    flex: 1 1 auto;
+    padding: 12px 14px;
     font-size: 15px;
   }
 }
